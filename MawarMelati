@@ -4420,6 +4420,11 @@ https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/k653vm77p
 https://op-flashcon-digdayahd-1.dens.tv/h/h71/wedo_sport.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPecnTbzxvRHEMfZjEoYIr5vr52RfMrx75tJSXBmfAPA&s=10" group-title="SPORTS GLOBAL", TRUE FOOTBAL 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/live-direck/refs/heads/main/TrueFootball3.m3u8
+
+
 
 
 
