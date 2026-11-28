@@ -4431,8 +4431,9 @@ https://raw.githubusercontent.com/SebutsajaMawar11/live-direck/refs/heads/main/A
 
 
 
-
-
+#EXTINF:-1 tvg-logo="https://artwork.espncdn.com/categories/77a343c0-2bbf-492a-ae10-4269f420701b/16x9/1280x720_20250916105913.jpg" group-title="SPORTS GLOBAL", ESPN LIVE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/live-direck/refs/heads/main/EspnLive.m3u8
 
 
 
