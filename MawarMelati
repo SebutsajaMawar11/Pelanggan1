@@ -3645,6 +3645,12 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1
 
 
 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQifiraJtiEjpSh4KuN4e3k9nc_lbesclhIiRK95BAE&s=10" group-title="SPORTS PREMIUM", SKY SPORT - ARENA (KILAT TV)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://kilat-live.com/
+https://tv.canal86.my.id/kilatlive/live/3ad71d6b-2279-4a29-99a0-5827c163c1d1.m3u8
+
+
 
 #EXTINF:-1 tvg-logo="https://www.tvnewsroom.co.uk/wp-content/uploads/2016/03/Sky-Sports-Mix.jpg" group-title="SPORTS PREMIUM", SKY SPORT - MIX
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
