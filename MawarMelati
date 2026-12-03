@@ -10852,7 +10852,11 @@ https://ott.rocket-ott.shop/oxygen/index.m3u8?id=kompastv
 https://ott.rocket-ott.shop/oxygen/index.m3u8?id=metrotv
 
 
-
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", soccer
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+#EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
+https://cdngateway.rkda.my.id/dash/93b2146fd78ae8bfd7f18eb949eaa07fca4d0c5e47133eec/manifest.mpd?pc=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InYxIn0.eyJjYXBWZXJzaW9uIjoxLCJzZXNzaW9uSWQiOiI5M2IyMTQ2ZmQ3OGFlOGJmZDdmMThlYjk0OWVhYTA3ZmNhNGQwYzVlNDcxMzNlZWMiLCJjaGFubmVsQ29kZSI6InNvY2NlcmNoIiwic291cmNlUmV2aXNpb24iOjI5LCJzY29wZSI6IkRBU0hfTUFOSUZFU1QiLCJpc3N1ZWRBdCI6MTc5NjMwNTQyNSwiZXhwaXJlc0F0IjoxNzk2MzA1NDg1LCJub25jZSI6Ijk3MmI4NWQyZDExMzY2NjVkMmEyNmJmNmUwNmRkODRhIiwicGxheWJhY2tDb250ZXh0IjoiVFYifQ.W4AZ8JFeW5hXi-eUjcUY3qqsC7x4AQRLmwVqEnaZsQY
 
 
 
