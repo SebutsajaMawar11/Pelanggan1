@@ -10853,12 +10853,33 @@ https://ott.rocket-ott.shop/oxygen/index.m3u8?id=kompastv
 https://ott.rocket-ott.shop/oxygen/index.m3u8?id=metrotv
 
 
-#EXTINF:-1 tvg-logo="https" group-title="TES 2", INdosiar
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
-https://raw.githubusercontent.com/SebutsajaMawar11/live-direck/refs/heads/main/IndosiarEvent.m3u8
-https://cdnb.rkda.my.id/t/rShlg7Rx4H_XyKLS9aIqkg/1796396171/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", ESPN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", ESPN 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
+http://38.211.118.56:50002/play/a0fa/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", ESPN 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://190.83.2.182:8090/ESPN3/index.m3u8
+http://85.237.89.160:9590/usa-s/ESPN-3-HD/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", ESPN 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://181.78.197.59:8000/play/a07n/index.m3u8
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", ESPN 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://181.78.12.119:16123/play/ch19/index.m3u8
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", ESPN UK
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 
 
 ==============================
