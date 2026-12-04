@@ -10860,7 +10860,6 @@ http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", ESPN 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
-http://38.211.118.56:50002/play/a0fa/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", ESPN 3
@@ -10880,6 +10879,31 @@ http://181.78.12.119:16123/play/ch19/index.m3u8
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", ESPN UK
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", TIVIBU
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://main.uxsyplayer6859599e6c.click/index.php?id=selcuktivibuspor1
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", TIVIBU
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://main.uxsyplayer6859599e6c.click/index.php?id=selcuktivibuspor2
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", TIVIBU
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://main.uxsyplayer6859599e6c.click/index.php?id=selcuktivibuspor3
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", TIVIBU
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://main.uxsyplayer6859599e6c.click/index.php?id=selcuktivibuspor4
+
+
+
+
 
 
 ==============================
