@@ -878,12 +878,12 @@ ________________________________________________________________________________
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
 #EXTVLCOPT:http-origin=https://m.vidio.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://vidio.dopaminetv.my.id/vidio/205/index.mpd
+#### https://vidio.dopaminetv.my.id/vidio/205/index.mpd
 
 
 #EXTINF:-1 tvg-logo="https://images.tokopedia.net/img/KRMmCm/2022/11/18/764205b5-0919-4a9a-8826-bab133aa796d.jpg" group-title="Indonesia Channels", INDOSIAR 2
 #EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/A-Indosiar1.m3u8
+#### https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/A-Indosiar1.m3u8
 
 
 
@@ -892,23 +892,23 @@ https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/A
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiNZaYICCx9iJHgYnpsutAfLaiN3mu6nzojU16uanyug&s=10" group-title="Indonesia Channels", BRI SUPER LEAGUE 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
-####### https://cdnb.rkda.my.id/t/0Ae30B8HqJoxjGRqwNWp8A/1795279010/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
-#### https://cdna.rkda.my.id/t/BeqGt0MYo-_vJ8M2tqz2YA/1794154113/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
+https://cdnb.rkda.my.id/t/rShlg7Rx4H_XyKLS9aIqkg/1796396171/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
 
 
 
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiNZaYICCx9iJHgYnpsutAfLaiN3mu6nzojU16uanyug&s=10" group-title="Indonesia Channels", BRI SUPER LEAGUE 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://rakettv.uk/
+#EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
+https://cdnb.rkda.my.id/t/VTcnzE-uOTS_ZsL2dGW8aw/1796394778/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
 
 
 
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiNZaYICCx9iJHgYnpsutAfLaiN3mu6nzojU16uanyug&s=10" group-title="Indonesia Channels", BRI SUPER LEAGUE 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://rakettv.uk/
-### https://rakettv.uk/api/sp/h0P6xgF81XHoozMRWzraJl_5KASApLdH6ajK723n5zDIQeMurQd2nuWbAW39WsQshhU-1WUPLcPzTnLpeNxBBRHVJHAVPnaqQ7BHTt0K9QALFDM5gqITnfVSDd4yS0O4fHAjdYqS7RDDTZ7IxWS9cdRtyVVaUSlietTOGiloF_B6aAvufCdG-z6xUVxTQvtpJrS4zFh4UQL2VMVQRvdU6z6xymdz6q7vEIYl4GFmMM5uo4cScpB8HE-nQy5s_ZcOP0h-1s-AC-AAjcn6LWQXaajoWfo15rX62a4HgL4o4hUsL2Pbqk-v7Eg0_bwqwyndq7OaBoQm2WpVh95OzekdTZ3ZRqlhMzR_A5_0PZRoJ8vB66xucNKNkQOZo1_eoOWiV2fU5cHUzrkL3ZS0i8n7mk4bmkVy4HJsZ-cKNngJ6HEWbRLUPg.m3u8
+#EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
+https://cdna.rkda.my.id/t/Fdf566-lBhsh8SnwjUzDgw/1796395626/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
 
 
 
@@ -950,7 +950,8 @@ https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/A
 
 #EXTINF:-1 tvg-logo="https://images.tokopedia.net/img/KRMmCm/2022/11/18/764205b5-0919-4a9a-8826-bab133aa796d.jpg" group-title="Indonesia Channels", INDOSIAR (FHD)
 http://royaltv.world:25461/live/M8012/3422/105.m3u8
-http://31.43.191.125:8080/vip451767442552/146602a9ba5a/34327
+http://013tv.com:8080/F24657/f44540b5/162138
+#### http://31.43.191.125:8080/vip451767442552/146602a9ba5a/34327
 #### http://royaltv.world:25461/live/M8012/3422/105.ts
 
 ### https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnsM5HwvOUP-b6zZddY2tfdY
