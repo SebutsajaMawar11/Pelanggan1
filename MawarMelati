@@ -10674,89 +10674,64 @@ https://livetr.teleromagna.it/mia/live/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8
 
-
+===============================
 
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", ANTV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/antv/index.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/Antv/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", rcti
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/Rcti/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", SCTV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/sctv/index.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/SCTV/playlist.m3u8
+
 
 
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", INDOSIAR
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/indosiar/index.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/Gtv/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https" group-title="TES 2", MOJI
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/moji/index.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 2", MOJI TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/mojitv/index.m3u8
-
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", kompas tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/Kompass/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", TRANS TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/transtv/index.m3u8
+http://50.7.233.114:8278/Transtv/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", MNC
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/mnc/index.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/Mnctv/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https" group-title="TES 2", MNC TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/mnctv/index.m3u8
 
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 2", GTV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/gtv/index.m3u8
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", mdtV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/NetTV/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", TRANS7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/trans7/index.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/Trans7_eko/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", TVONE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/tvone/index.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/Tvone/playlist.m3u8
 
 
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 2", iNEWS
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/inews/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 2", iNEWS TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/web/inewstv/index.m3u8
-
-
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", tvri sport
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/TVRI/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", spo1
@@ -10788,22 +10763,10 @@ https://tv.canal86.my.id/rkda/drm/moji-sd.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https" group-title="TES 2", spotv2
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/master/drm.php?id=115
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-origin=https://www.rctiplus.com
-https://dsgtq5sngxkde.cloudfront.net/spotv2/index.m3u8
-
-
-
-
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", indosiar 1
-#EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/A-Indosiar1.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/Gtv/playlist.m3u8
+###https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/A-Indosiar1.m3u8
 
 
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", moji
@@ -10813,8 +10776,9 @@ https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/A
 
 
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", antv
-#EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/A-Antv1.m3u8
+http://50.7.233.114:8278/Antv/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", transtv
@@ -10840,12 +10804,13 @@ https://ott.rocket-ott.shop/oxygen/index.m3u8?id=tvone
 
 
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", inewsTV
-#EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
-https://ott.rocket-ott.shop/oxygen/index.m3u8?id=inews
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/Inewstv/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https" group-title="TES 2", sinpotv
-#EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
-https://ott.rocket-ott.shop/oxygen/index.m3u8?id=sinpotv
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", sindonews
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/JakTV/playlist.m3u8
+
 
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", kompastv
 #EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
@@ -10856,6 +10821,8 @@ https://ott.rocket-ott.shop/oxygen/index.m3u8?id=kompastv
 #EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
 https://ott.rocket-ott.shop/oxygen/index.m3u8?id=metrotv
 
+
+========================
 
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", ESPN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
@@ -10872,21 +10839,75 @@ http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https" group-title="TES 2", XXXX
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", ASTRO ARENA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-ht
+http://50.7.233.114:8278/Arena/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https" group-title="TES 2", TIVIBU
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", ASTRO ARENA 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/Arena2/playlist.m3u8
 
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 2", TIVIBU
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", ASTRO ARENA BOLA 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/Bolaarena1/playlist.m3u8
 
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 2", TIVIBU
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", ASTRO BADMINTON
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/go_badminton1/playlist.m3u8
+http://50.7.233.114:8278/go_badminton2/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", ASTRO CRICKET
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/Acricket/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", ASTRO EPL 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/go_assp1x/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", ASTRO FOOTBALL
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/go_assp4/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", ASTRO GOLF
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/Agolf/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", ASTRO PREMIER LEAGUE 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/go_assp1/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", ASTRO PREMIER LEAGUE 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/go_assp2/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", ASTRO SPORT PLUS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/go_sportsplus/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", SPOTV FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/go_spotv/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", SPOTV 2 FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/go_spotv2/playlist.m3u8
+
+
+
+
+
+
+
+
+
 
 
 
