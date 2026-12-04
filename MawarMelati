@@ -868,7 +868,7 @@ ________________________________________________________________________________
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #EXTVLCOPT:http-referrer=http://www.vidio.com/
-##### https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash
+https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash
 
 
 
@@ -892,7 +892,7 @@ ________________________________________________________________________________
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/iUhocH3PziQ/hq720.jpg" group-title="Indonesia Channels", INDOSIAR - BRI SUPER LEAGUE 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
-https://cdnb.rkda.my.id/t/rShlg7Rx4H_XyKLS9aIqkg/1796396171/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
+### https://cdnb.rkda.my.id/t/rShlg7Rx4H_XyKLS9aIqkg/1796396171/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
 
 
 
@@ -900,7 +900,7 @@ https://cdnb.rkda.my.id/t/rShlg7Rx4H_XyKLS9aIqkg/1796396171/3897b566-43d7-4f1e-8
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/iUhocH3PziQ/hq720.jpg" group-title="Indonesia Channels", INDOSIAR - BRI SUPER LEAGUE 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
-https://cdnb.rkda.my.id/t/VTcnzE-uOTS_ZsL2dGW8aw/1796394778/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
+### https://cdnb.rkda.my.id/t/VTcnzE-uOTS_ZsL2dGW8aw/1796394778/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
 
 
 
@@ -908,7 +908,7 @@ https://cdnb.rkda.my.id/t/VTcnzE-uOTS_ZsL2dGW8aw/1796394778/3897b566-43d7-4f1e-8
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/iUhocH3PziQ/hq720.jpg" group-title="Indonesia Channels", INDOSIAR - BRI SUPER LEAGUE 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
-https://cdna.rkda.my.id/t/Fdf566-lBhsh8SnwjUzDgw/1796395626/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
+### https://cdna.rkda.my.id/t/Fdf566-lBhsh8SnwjUzDgw/1796395626/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
 
 
 
@@ -10741,14 +10741,7 @@ https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/mitr07scim/
 
 
 
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 2", HI-YAH TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://dbrb49pjoymg4.cloudfront.net/10001/99991302/hls/playlist.m3u8?ads.xumo_channelId=99991302&ads.xumo_streamId=99991302&ads.channelId=99991302&ads.channelName=hiyah_us&ads.caid=hiyah&ads.csid=xumo_[PLATFORM]_hiyah_ssai&ads._fw_coppa=0&ads.xumo_contentId=236&ads.xumo_contentName=HiYah&ads.xumo_providerId=236&ads.xumo_providerName=HiYah&ads._fw_ifa_type=[IFA_TYPE]&ads._fw_did=[IFA]&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads._fw_is_lat=[IS_LAT]&ads._fw_us_privacy=[CCPA_Value]&ads.genre=Movie,Movies,FF,Entertainment,Sport,Action,GV,Drama,GD&ads._fw_content_category=[IAB_content_category]&ads._fw_content_language=[content_language]&ads._fw_content_genre=Movie,Movies,FF,Entertainment,Sport,Action,GV,Drama,GD&ads._fw_content_rating=[content_rating]&ads._fw_deviceMake=[device_make]&ads._fw_device_model=[device_model]&ads.xumo_platform=[PLATFORM]&ads.site_id=[publica_site_id]&ads.appVersion=[APP_VERSION]&ads._fw_app_bundle=[app_bundle]&ads._fw_app_store_url=[app_store_url]&ads.appName=XumoPlay
-
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 2", SKYSPORT MOTOGP
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", SKYSPORT MOTOGP (kilattv)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://mirror-2.kilat-live.com/
 https://rr4---sn-8pxuuxa-on.tvlivegoogle.vip/IT_SKY_SPORTS_MOTOGP_TV/tracks-v1a1/mono.ts.m3u8
@@ -10767,38 +10760,11 @@ http://50.7.233.114:8278/Gtv/playlist.m3u8
 ###https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/A-Indosiar1.m3u8
 
 
-#EXTINF:-1 tvg-logo="https" group-title="TES 2", moji
-#EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/A-Moji1.m3u8
-
-
 
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", antv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/A-Antv1.m3u8
+###https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/A-Antv1.m3u8
 http://50.7.233.114:8278/Antv/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 2", transtv
-#EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/A-Transtv1.m3u8
-https://ott.rocket-ott.shop/oxygen/index.m3u8?id=transtv
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 2", trans7
-#EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
-https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/A-Trans07.m3u8
-https://ott.rocket-ott.shop/oxygen/index.m3u8?id=trans7
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 2", sctv
-#EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
-https://ott.rocket-ott.shop/oxygen/index.m3u8?id=sctv
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 2", tvone
-#EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
-https://ott.rocket-ott.shop/oxygen/index.m3u8?id=tvone
 
 
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", inewsTV
@@ -10811,13 +10777,13 @@ http://50.7.233.114:8278/JakTV/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", kompastv
-#EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
-https://ott.rocket-ott.shop/oxygen/index.m3u8?id=kompastv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/Kompass/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https" group-title="TES 2", metrotv
-#EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux;Android 13) ExoPlayerLib/2.18.1
-https://ott.rocket-ott.shop/oxygen/index.m3u8?id=metrotv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://50.7.233.114:8278/metrotv_eko/playlist.m3u8
 
 
 ========================
