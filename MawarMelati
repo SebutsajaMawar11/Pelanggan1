@@ -3161,14 +3161,14 @@ digisport
 #EXTINF:-1 tvg-id="digisport 1" tvg-logo="https://www.unblockitall.com/wp-content/uploads/2018/07/digi-sport.jpg" group-title="SPORTS PREMIUM", DIGI SPORT 1
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleCoreMedia/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://canale-tv.com/
-https://sw.run/CAMPKTR-DGS-1
+### https://sw.run/CAMPKTR-DGS-1
 https://dokagents.site/live/digisport1/mono.m3u8
 
 
 #EXTINF:-1 tvg-id="digisport 2" tvg-logo="https://www.unblockitall.com/wp-content/uploads/2018/07/digi-sport.jpg" group-title="SPORTS PREMIUM", DIGI SPORT 2
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleCoreMedia/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://canale-tv.com/
-https://sw.run/CAMPKTR-DGS-2
+### https://sw.run/CAMPKTR-DGS-2
 https://dokagents.site/live/digisport2/mono.m3u8
 
 
