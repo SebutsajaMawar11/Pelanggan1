@@ -3785,13 +3785,15 @@ STANTA SPORT
 
 #EXTINF:-1 tvg-logo="https://www.maxima.best/images/news/match.jpg" group-title="SPORTS PREMIUM", Матч!Футбол 1 (TERSEDIA SAAT LIVE)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-http://stream.mcquack.net/130/index.m3u8
+http://23.237.228.134/stream/s_QIpJICFRAnengfQ-FOYiyXtJeTQSRPsVqyOi68wPjGM/index.m3u8
+## http://stream.mcquack.net/130/index.m3u8
 
 
 
 #EXTINF:-1 tvg-logo="https://www.maxima.best/images/news/match.jpg" group-title="SPORTS PREMIUM", Матч!Футбол 2 (TERSEDIA SAAT LIVE)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-http://stream.mcquack.net/142/index.m3u8
+http://23.237.228.134/stream/s_cMeP4zmD13M39l3iQmsq8_ALNZQcYD2enjUCobyaSYo/index.m3u8
+### http://stream.mcquack.net/142/index.m3u8
 
 
 
