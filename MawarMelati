@@ -3037,47 +3037,6 @@ https://cdn.aceimg.com/tAAiNe1pP.mp4
 ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐
 
 
-====================
-PRIMA SPORT
-
-
-#EXTINF:-1 tvg-id="PrimaSport1.ro" tvg-name="Prima Sport 1&quot; tvg-logo="https://i.ytimg.com/vi/6A0Aa_5tIc0/mqdefault.jpg" group-title="SPORTS PREMIUM", PRIMA SPORT 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://iron1.xn--x2rw19a.space/000/
-https://iron1.xn--x2rw19a.space/puk1/usergenrx0cir27aq.m3u8
-http://91.235.165.117:8001/play/a07x/index.m3u8
-
-
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="PrimaSport2.ro" tvg-name="Prima Sport 2&quot; tvg-logo="https://i.ytimg.com/vi/_gJCS-C_Kgc/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGEwgZSheMA8=&rs=AOn4CLBa1SC1gOj_a0hviQBZwAQCgoXZzw" group-title="SPORTS PREMIUM", PRIMA SPORT 2 
-#EXTVLCOPT:http-referrer=https://iron1.xn--x2rw19a.space/000/
-https://iron1.xn--x2rw19a.space/puk2/usergenrnd0clv03fyt.m3u8
-http://91.235.165.117:8001/play/a07y/index.m3u8
-
-
-
-#EXTINF:-1 tvg-id="PrimaSport3.ro" tvg-name="Prima Sport 3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR25UT3ORm_VB064OxhS9tNS2EPsZI82ua4eQ&s" group-title="SPORTS PREMIUM", PRIMA SPORT 3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://iron1.xn--x2rw19a.space/000/
-https://iron1.xn--x2rw19a.space/puk3/usergenrx4t0l8sybkr.m3u8
-http://91.235.165.117:8001/play/a07z/index.m3u8
-
-
-
-#EXTINF:-1 tvg-id="PrimaSport4.ro" tvg-name="Prima Sport 4" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d4/Prima_Sport_4_Station_ID.png/revision/latest/scale-to-width-down/250?cb=20230326135104" group-title="SPORTS PREMIUM", PRIMA SPORT 4 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://pulse1.sanseny001.shop/000/
-https://pulse1.sanseny001.shop/puk4/usergendx3j2x4tqrnd.m3u8
-
-
-
-#EXTINF:-1 tvg-id="PrimaSport5.ro" tvg-name="Prima Sport 5" tvg-logo="https://www.media-max.ro/wp-content/uploads/2024/10/Prima-Sport-5-revine-in-grila-Vodafone.jpg" group-title="SPORTS PREMIUM", PRIMA SPORT 5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://pulse1.sanseny001.shop/000/
-https://pulse1.sanseny001.shop/puk5/usergen0grnd8l2y6gw.m3u8
-
-
-
 ======================
 TNT SPORT
 
@@ -3764,6 +3723,49 @@ http://main.light-ott.net/play/live.php?mac=A0:BB:3E:02:3D:A8&stream=959381&exte
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrSKDKxO3LvMTZl3FhQPFID-aHKEiLlzkXx9P0ifSQ4g&s" group-title="SPORTS PREMIUM", DAZN RISE
 http://31.43.191.125:8080/VIP018671742134028370/799c8439dd30/135422
+
+
+
+====================
+PRIMA SPORT
+
+
+#EXTINF:-1 tvg-id="PrimaSport1.ro" tvg-name="Prima Sport 1&quot; tvg-logo="https://i.ytimg.com/vi/6A0Aa_5tIc0/mqdefault.jpg" group-title="SPORTS PREMIUM", PRIMA SPORT 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://iron1.xn--x2rw19a.space/000/
+### https://iron1.xn--x2rw19a.space/puk1/usergenrx0cir27aq.m3u8
+http://91.235.165.117:8001/play/a07x/index.m3u8
+
+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="PrimaSport2.ro" tvg-name="Prima Sport 2&quot; tvg-logo="https://i.ytimg.com/vi/_gJCS-C_Kgc/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGEwgZSheMA8=&rs=AOn4CLBa1SC1gOj_a0hviQBZwAQCgoXZzw" group-title="SPORTS PREMIUM", PRIMA SPORT 2 
+#EXTVLCOPT:http-referrer=https://iron1.xn--x2rw19a.space/000/
+### https://iron1.xn--x2rw19a.space/puk2/usergenrnd0clv03fyt.m3u8
+http://91.235.165.117:8001/play/a07y/index.m3u8
+
+
+
+#EXTINF:-1 tvg-id="PrimaSport3.ro" tvg-name="Prima Sport 3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR25UT3ORm_VB064OxhS9tNS2EPsZI82ua4eQ&s" group-title="SPORTS PREMIUM", PRIMA SPORT 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://iron1.xn--x2rw19a.space/000/
+### https://iron1.xn--x2rw19a.space/puk3/usergenrx4t0l8sybkr.m3u8
+http://91.235.165.117:8001/play/a07z/index.m3u8
+
+
+
+#EXTINF:-1 tvg-id="PrimaSport4.ro" tvg-name="Prima Sport 4" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d4/Prima_Sport_4_Station_ID.png/revision/latest/scale-to-width-down/250?cb=20230326135104" group-title="SPORTS PREMIUM", PRIMA SPORT 4 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://pulse1.sanseny001.shop/000/
+https://pulse1.sanseny001.shop/puk4/usergendx3j2x4tqrnd.m3u8
+
+
+
+#EXTINF:-1 tvg-id="PrimaSport5.ro" tvg-name="Prima Sport 5" tvg-logo="https://www.media-max.ro/wp-content/uploads/2024/10/Prima-Sport-5-revine-in-grila-Vodafone.jpg" group-title="SPORTS PREMIUM", PRIMA SPORT 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://pulse1.sanseny001.shop/000/
+https://pulse1.sanseny001.shop/puk5/usergen0grnd8l2y6gw.m3u8
+
+
 
 
 ===============
