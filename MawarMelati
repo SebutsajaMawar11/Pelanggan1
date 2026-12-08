@@ -10927,6 +10927,10 @@ http://013tv.com:8080/F24657/f44540b5/298628
 https://raw.githubusercontent.com/SebutsajaMawar11/live-direck/refs/heads/main/Bri-Super1.m3u8
 
 
+#EXTINF:-1 tvg-logo="https" group-title="TES 2", mj
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/live-direck/refs/heads/main/MojiSport.m3u8
+
 
 
 ==============================
