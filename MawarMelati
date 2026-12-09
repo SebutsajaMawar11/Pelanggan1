@@ -10566,8 +10566,75 @@ https://raw.githubusercontent.com/SebutsajaMawar11/live-direck/refs/heads/main/B
 https://raw.githubusercontent.com/SebutsajaMawar11/live-direck/refs/heads/main/MojiSport.m3u8
 
 
-#EXTINF:-1 tvg-logo="https" group-title="TES 2", inds
-https://siger-1.streams.my.id/indosiar/ngising.m3u8
+=============tes 3===========
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 3", astro arena 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://31.42.176.223:80/live.ts?channelId=93729&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 3", astro arena 2 stadium
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://31.42.176.223:80/live.ts?channelId=132148&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 3", astro arena bola 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://31.42.176.223:80/live.ts?channelId=133062&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 3", astro arena bola 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://31.42.176.223:80/live.ts?channelId=133063&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 3", astro badminton 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://31.42.176.223:80/live.ts?channelId=133049&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 3", astro badminton 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://31.42.176.223:80/live.ts?channelId=133050&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 3", astro cricket
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://31.42.176.223:80/live.ts?channelId=128494&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 3", astro football
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://31.42.176.223:80/live.ts?channelId=93742&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 3", astro prima
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://31.42.176.223:80/live.ts?channelId=93734&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 3", astro
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 3", astro spotv 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://31.42.176.223:80/live.ts?channelId=133045&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 3", astro spotv 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://31.42.176.223:80/live.ts?channelId=133046&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
+
+
+
+
+
+
+
+
 
 
 
