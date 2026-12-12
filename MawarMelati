@@ -10628,8 +10628,10 @@ http://31.42.176.223:80/live.ts?channelId=133046&uid=18357&deviceSn=C1570EC43E0E
 
 
 
-
-
+#EXTINF:-1 tvg-logo="https" group-title="TES 3", espn
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://messi.damitv.st/
+https://messi.damitv.st/c/b8e5c6f84d.m3u8?ct=xjQAfzTh3Neoylwi5luhkg&e=1797072565
 
 
 
