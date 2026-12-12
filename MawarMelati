@@ -10748,24 +10748,198 @@ http://31.42.176.223:80/live.ts?channelId=133045&uid=18357&deviceSn=C1570EC43E0E
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 http://31.42.176.223:80/live.ts?channelId=133046&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
 
+======================
+TES 4
 
 
-#EXTINF:-1 tvg-logo="https" group-title="TES 3", espn /deportase
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/c/b8e5c6f84d.m3u8?ct=xjQAfzTh3Neoylwi5luhkg&e=1797072565
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 1
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=1
 
 
-#EXTINF:-1 tvg-logo="https" group-title="TES 3", espn /usa
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/c/3c1c199431.m3u8?ct=7jkvFJfjP4lMlClvrQHIwg&e=1797072778
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 2
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=2
 
 
-#EXTINF:-1 tvg-logo="https" group-title="TES 3", espn 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://messi.damitv.st/
-https://messi.damitv.st/c/7ad408a19c.m3u8?ct=WVpFw5Pw8-rLFE5ZoM51WA&e=1797073116
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 3
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=3
+
+
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 4
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=4
+
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 5
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=5
+
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 6
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=6
+
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 7
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=7
+
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 8
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=8
+
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 9
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=9
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 10
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=10
+
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 11
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=11
+
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 12
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=12
+
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 13
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=13
+
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 14
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=14
+
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 15
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=15
+
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 16
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=16
+
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 17
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=17
+
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 18
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=18
+
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 19
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=19
+
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 20
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=20
+
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 21
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=21
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 22
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=22
+
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 23
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=23
+
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", 24
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://qtv.my.id/vision/index.m3u8?id=24
 
 
 
