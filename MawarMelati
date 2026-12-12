@@ -10712,6 +10712,12 @@ http://31.42.176.223:80/live.ts?channelId=133045&uid=18357&deviceSn=C1570EC43E0E
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 http://31.42.176.223:80/live.ts?channelId=133046&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
 
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 3", sky sport motogp
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://93.113.203.152/iptv/ZBE628EP2BYBP5/19133/manifest.m3u8
+
+
 ======================
 TES 4
 
