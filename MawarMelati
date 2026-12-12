@@ -3519,15 +3519,16 @@ http://stream.mcquack.net/178/index.m3u8
 ⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐
 
 
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a6/Astro_Stadium_%28Aug_2026%29.png" group-title="ASTRO SPORTS FHD", ASTRO STADIUM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+http://31.42.176.223:80/live.ts?channelId=132148&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
+
+
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0d/Astro_Arena_1_%282024%29.png" group-title="ASTRO SPORTS FHD", ASTRO ARENA 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 http://31.42.176.223:80/live.ts?channelId=93729&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
 
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a6/Astro_Stadium_%28Aug_2026%29.png" group-title="ASTRO SPORTS FHD", ASTRO STADIUM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-http://31.42.176.223:80/live.ts?channelId=132148&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
 
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/Astro_Arena_Bola_1_%282024%29.png" group-title="ASTRO SPORTS FHD", ASTRO ARENA BOLA 1
