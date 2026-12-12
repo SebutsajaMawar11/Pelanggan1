@@ -10613,7 +10613,7 @@ https://raw.githubusercontent.com/SebutsajaMawar11/live-direck/refs/heads/main/M
 #EXTINF:-1 tvg-logo="https" group-title="TES 3", astro arena 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 http://31.42.176.223:80/live.ts?channelId=93729&uid=18357&deviceSn=C1570EC43E0EE&deviceMac=00:1A:79:83:61:37
-
+https://raw.githubusercontent.com/SebutsajaMawar11/live-direck/refs/heads/main/AstroArena1.m3u8
 
 #EXTINF:-1 tvg-logo="https" group-title="TES 3", astro arena 2 stadium
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
