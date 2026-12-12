@@ -10752,7 +10752,7 @@ http://31.42.176.223:80/live.ts?channelId=133046&uid=18357&deviceSn=C1570EC43E0E
 TES 4
 
 
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 1
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", RCTI
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -10760,7 +10760,7 @@ http://qtv.my.id/vision/index.m3u8?id=1
 
 
 
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 2
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", MNCTV
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -10768,7 +10768,7 @@ http://qtv.my.id/vision/index.m3u8?id=2
 
 
 
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 3
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", GTV
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -10777,169 +10777,12 @@ http://qtv.my.id/vision/index.m3u8?id=3
 
 
 
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 4
+#EXTINF:-1 tvg-logo="https" group-title="TES 4", INEWS
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://qtv.my.id/vision/index.m3u8?id=4
 
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 5
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://qtv.my.id/vision/index.m3u8?id=5
-
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 6
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://qtv.my.id/vision/index.m3u8?id=6
-
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 7
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://qtv.my.id/vision/index.m3u8?id=7
-
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 8
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://qtv.my.id/vision/index.m3u8?id=8
-
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 9
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://qtv.my.id/vision/index.m3u8?id=9
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 10
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://qtv.my.id/vision/index.m3u8?id=10
-
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 11
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://qtv.my.id/vision/index.m3u8?id=11
-
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 12
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://qtv.my.id/vision/index.m3u8?id=12
-
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 13
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://qtv.my.id/vision/index.m3u8?id=13
-
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 14
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://qtv.my.id/vision/index.m3u8?id=14
-
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 15
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://qtv.my.id/vision/index.m3u8?id=15
-
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 16
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://qtv.my.id/vision/index.m3u8?id=16
-
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 17
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://qtv.my.id/vision/index.m3u8?id=17
-
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 18
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://qtv.my.id/vision/index.m3u8?id=18
-
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 19
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://qtv.my.id/vision/index.m3u8?id=19
-
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 20
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://qtv.my.id/vision/index.m3u8?id=20
-
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 21
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://qtv.my.id/vision/index.m3u8?id=21
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 22
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://qtv.my.id/vision/index.m3u8?id=22
-
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 23
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://qtv.my.id/vision/index.m3u8?id=23
-
-
-
-#EXTINF:-1 tvg-logo="https" group-title="TES 4", 24
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://qtv.my.id/vision/index.m3u8?id=24
 
 
 
