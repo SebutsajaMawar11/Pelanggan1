@@ -10946,6 +10946,20 @@ http://31.42.176.223:80/live.ts?channelId=133046&uid=18357&deviceSn=C1570EC43E0E
 http://93.113.203.152/iptv/ZBE628EP2BYBP5/19133/manifest.m3u8
 
 
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 3", vod1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://icefile.biz.id/
+https://icefile.biz.id/api/v1/media/d29e09e180c5ccfda9ef1da908958366/encoded/1/1920x800/file.mp4?playToken=1797173221.bd5221.93af2e747eaaf168&inline=1
+
+
+#EXTINF:-1 tvg-logo="https" group-title="TES 3", vod2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://icefile.biz.id/embed/d29e09e180c5ccfda9ef1da908958366/
+https://icefile.biz.id/api/v1/media/d29e09e180c5ccfda9ef1da908958366/encoded/1/1920x800/file.mp4?playToken=1797173221.bd5221.93af2e747eaaf168&inline=1
+
+
+
 ======================
 TES 4
 
