@@ -86,6 +86,15 @@ https://rbtv-resolver-5.xr3ed-cdn5.workers.dev/live/a_jCyL68u5V-4q_fuPhN-iVZYEdE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36
 https://rbtv-resolver-10.xr3ed-cdn10.workers.dev/live/mAFnpNUm5EjcbaBJSFWZFmt3-xQBPbSDrO1b4bnx0snFOLsiHA.m3u8?s=0
 
+
+#EXTINF:-1 tvg-id="rbtv-4474816" tvg-name="⏳ 18/12 15:30 PSS Sleman vs Persijap Jepara" tvg-logo="https://logos1.tcxru135mdqf.ru/aelogo/football/team/20bf90d9a55ef5dc4a503754db3f8b49.png!w80" group-title="🔴 Live Event",🔴 18/12 15:30 PSS Sleman vs Persijap Jepara 2
+#EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36
+https://cdna.rkda.my.id/t/1Zy2Z13ktC_230FjwM1QGA/1797546279/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
+
+
+
+
 #EXTINF:-1 tvg-id="rbtv-4501672" tvg-name="⏳ 18/12 15:30 Cilegon United vs Persis Solo" tvg-logo="https://logos1.tcxru135mdqf.ru/aelogo/football/team/2eb5db8b5b2ae29e26ad2b4fc567a43d.png!w80" group-title="🔴 Live Event",🔴 18/12 15:30 Cilegon United vs Persis Solo
 #EXTVLCOPT:http-referrer=https://lola30es.mpipzni2naturally32kistomach.ru/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36
@@ -97,6 +106,15 @@ https://rbtv-resolver-8.xr3ed-cdn8.workers.dev/live/bd-rVkMzVWCWlX8bd686i0lsMJ5h
 #EXTVLCOPT:http-referrer=https://lola30es.mpipzni2naturally32kistomach.ru/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36
 https://rbtv-resolver-5.xr3ed-cdn5.workers.dev/live/arrvZfQa3DHbCraBzJS53r2YJxHhm1hSKkaLXgcC8oxkOPY8FQ.m3u8?s=0
+
+
+
+#EXTINF:-1 tvg-id="rbtv-4474826" tvg-name="⏳ 19:00 Persita Tangerang vs Persebaya Surabaya" tvg-logo="https://logos1.tcxru135mdqf.ru/aelogo/football/team/da85ffb03146e72ce9928729dcabda51.png!w80" group-title="🔴 Live Event",⏳ 19:00 Persita Tangerang vs Persebaya Surabaya 2
+#EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36
+https://cdna.rkda.my.id/t/PFftMpJcvRnoflfBH6Y7uQ/1797546096/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
+
+
 
 #EXTINF:-1 tvg-id="rbtv-4501067" tvg-name="⏳ 19:00 Semen Padang vs PSGC Ciamis" tvg-logo="https://logos1.tcxru135mdqf.ru/aelogo/football/team/9e3f239ce165426aad6cbcd64b7679da.png!w80" group-title="🔴 Live Event",⏳ 19:00 Semen Padang vs PSGC Ciamis
 #EXTVLCOPT:http-referrer=https://lola30es.mpipzni2naturally32kistomach.ru/
