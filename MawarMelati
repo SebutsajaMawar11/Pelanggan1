@@ -7384,6 +7384,12 @@ https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/Ghost
 
 
 
+#EXTINF:-1 tvg-logo="https://pic1.iqiyipic.com/jisu/20261219/64/c4/78b88f52214c24a6005ab2a46c80edfd_1013_569.jpg" group-title="📁 MOVIES - REQUEST", IMMORTAL DYNASTY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/ImmortalDynasty.m3u8
+
+
+
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/DmphKRCN4LQ/maxresdefault.jpg" group-title="📁 MOVIES - REQUEST", OPERATION MOLE (OM)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/OperationMole.m3u8
