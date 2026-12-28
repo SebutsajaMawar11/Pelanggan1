@@ -142,7 +142,8 @@ http://qtv.my.id/vision/index.m3u8?id=2
 #EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/374/437374-SNAPSHOT-m.png" group-title="Indonesia Channels", MNCTV HD (R+)
 #EXTVLCOPT:http-user-agent=android-R+
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://rplus.inisemar.my.id/mnctv.m3u8
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798491280~hmac=14abb398cb74e8a06c6ca5d6b2c69b704e81c75e902a1815694cac88d92e1984
+### https://rplus.inisemar.my.id/mnctv.m3u8
 
 
 
