@@ -520,7 +520,14 @@ ________________________________________________________________________________
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
-https://d2fju9wjtramfs.cloudfront.net/live/str0/indosiar/dash/indosiar.mpd
+#### https://d2fju9wjtramfs.cloudfront.net/live/str0/indosiar/dash/indosiar.mpd
+
+
+#EXTINF:-1 tvg-logo="https://images.tokopedia.net/img/KRMmCm/2022/11/18/764205b5-0919-4a9a-8826-bab133aa796d.jpg" group-title="Indonesia Channels", INDOSIAR HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.dens.tv/
+https://op-group1-densxvisionhd-1.dens.tv/h/h0235/index.m3u8
+
 
 
 
