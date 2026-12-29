@@ -5169,19 +5169,24 @@ https://cdn.aceimg.com/vURpA40sj.mp4
 ===============🔴🔴🔴==================
 
 
-#EXTINF:-1 tvg-logo="XXXXXXXXXXXXX" group-title="▶VOD INDO◀", XXXXXXX
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk7R4CrR67mJXfNHf38l4g6N6lyY4PUcC_zTLM0YJ6WJ4r9ZlAoPd3IM8&s=10" group-title="▶VOD INDO◀", YANG LAIN BOLEH HILANG ASAL KAU JANGAN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDyangLainBolehHilang-AsalKauJangan.m3u8
 
 
-
-#EXTINF:-1 tvg-logo="XXXXXXXXXXXXX" group-title="▶VOD INDO◀", XXXXXXX
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/9lK3S_yoWDw/maxresdefault.jpg" group-title="▶VOD INDO◀", PERUMAHAN LADDALAND (HORROR)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#### https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDperumahanLaddaland.m3u8
 
 
-
-#EXTINF:-1 tvg-logo="XXXXXXXXXXXXX" group-title="▶VOD INDO◀", XXXXXXX
+#EXTINF:-1 tvg-logo="https://assets-a1.kompasiana.com/items/album/2026/05/15/hq720-1-6a06a90634777c22f36538c2.jpg" group-title="▶VOD INDO◀", CYBERBULLYING
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDcyberBullying.m3u8
 
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/hcwgcYtO1ko/maxresdefault.jpg" group-title="▶VOD INDO◀", AYAH AKU MAU CERITA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDayahAkuMauCerita.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/jztyS4Y4uNM/maxresdefault.jpg" group-title="▶VOD INDO◀", HARUSNYA HORROR
@@ -6116,6 +6121,14 @@ https://cdn.aceimg.com/vURpA40sj.mp4
 
 
 =======================
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/9lK3S_yoWDw/maxresdefault.jpg" group-title="FILM HOROR", PERUMAHAN LADDALAND (HORROR)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDperumahanLaddaland.m3u8
+
+
 
 
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/kw0dQT49FqY/maxresdefault.jpg" group-title="FILM HOROR", SIHIR TANAH KUBUR
