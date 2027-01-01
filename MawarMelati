@@ -6751,6 +6751,15 @@ https://cdn.aceimg.com/vURpA40sj.mp4
 
 ==================================
 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbR8fAc_yHSMbn0mWww5cQKl0AaGk0o5yAMM6EFw_Low&s" group-title="📁 MOVIES - REQUEST", MIDNIGHT INCENSE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/Midnight-Incense.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/bBRY40V2mqE/maxresdefault.jpg" group-title="📁 MOVIES - REQUEST", LORD OF THE FLIES
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/VodLuar/refs/heads/main/LordOfTheFlies.m3u8
 
 
 
