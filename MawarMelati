@@ -4493,6 +4493,11 @@ https://cdn.aceimg.com/vURpA40sj.mp4
 ===============🔴🔴🔴==================
 
 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQptHPflyGSN57LJBYBjHywKhx57znCqS54xWyLbotrRQ&s=10" group-title="▶VOD INDO◀", SECRETS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDsecrets.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk7R4CrR67mJXfNHf38l4g6N6lyY4PUcC_zTLM0YJ6WJ4r9ZlAoPd3IM8&s=10" group-title="▶VOD INDO◀", YANG LAIN BOLEH HILANG ASAL KAU JANGAN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://raw.githubusercontent.com/SebutsajaMawar11/rollingvdir/refs/heads/main/B-VDyangLainBolehHilang-AsalKauJangan.m3u8
