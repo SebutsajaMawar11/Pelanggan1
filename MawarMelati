@@ -3164,7 +3164,7 @@ https://tv.canal86.my.id/kilatlive/live/3ad71d6b-2279-4a29-99a0-5827c163c1d1.m3u
 
 
 
-#EXTINF:-1 tvg-logo="https://www.tvnewsroom.co.uk/wp-content/uploads/2016/03/Sky-Sports-Mix.jpg" group-title="SPORTS PREMIUM", SKY SPORT - MIX
+#EXTINF:-1 tvg-logo="https://cdn.mos.cms.futurecdn.net/446e121b36148da683f44eeab7233835.jpg" group-title="SPORTS PREMIUM", SKY SPORT - MIX
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
